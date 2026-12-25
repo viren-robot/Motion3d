@@ -1,0 +1,12 @@
+{
+  "name": "motion3d-guide",
+  "version": "0.1.0",
+  "description": "Plans 3D videos for the motion3d renderer: shot lists, scene layout, materials, lights, camera keyframes, titles, transitions, export presets and voiceover timings. Documentation only.",
+  "author": { "name": "viren-robot" },
+  "license": "MIT",
+  "icon": "icon.png",
+  "privacyPolicyUrl": "https://github.com/viren-robot/Motion3d/blob/main/motion3d-guide/PRIVACY.md",
+  "documentationUrl": "https://github.com/viren-robot/Motion3d/blob/main/motion3d-guide/README.md",
+  "supportUrl": "https://github.com/viren-robot/Motion3d/issues",
+  "repository": "https://github.com/viren-robot/Motion3d"
+}
