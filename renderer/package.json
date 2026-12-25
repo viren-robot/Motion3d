@@ -10,7 +10,7 @@
   "files": ["bin", "src", "lib", "examples", "README.md", "PRIVACY.md", "LICENSE"],
   "engines": { "node": ">=20" },
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test test/*.test.js",
     "demo": "node bin/motion3d.js render examples/demo/spec.json out/demo.mp4"
   },
   "dependencies": {

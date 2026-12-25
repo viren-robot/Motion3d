@@ -1,0 +1,16 @@
+{
+  "name": "motion3d",
+  "owner": {
+    "name": "viren-robot"
+  },
+  "plugins": [
+    {
+      "name": "motion3d-guide",
+      "source": "./motion3d-guide",
+      "description": "Plans 3D videos for the motion3d renderer: shot lists, scene layout, materials, lights, camera keyframes, titles, transitions, export presets and voiceover timings. Documentation only."
+    }
+  ],
+  "metadata": {
+    "description": "Documentation-only plugins for planning motion3d 3D videos."
+  }
+}
