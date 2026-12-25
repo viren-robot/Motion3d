@@ -1,0 +1,17 @@
+{
+  "name": "motion3d demo",
+  "preset": "720p-draft",
+  "shots": [
+    { "id": "orbit", "scene": "./scenes/orbit.js", "duration": 6 },
+    { "id": "grid", "scene": "./scenes/grid.js", "duration": 4,
+      "transitionIn": { "type": "dip", "color": "#000000", "duration": 0.6 } }
+  ],
+  "titles": [
+    { "template": "title-card", "text": "motion3d", "subtitle": "Deterministic 3D video", "start": 0.3, "duration": 2.8, "fadeIn": 0.5, "fadeOut": 0.5 },
+    { "template": "lower-third", "text": "Glossy, metal, glass, matte", "subtitle": "Material presets", "start": 3.4, "duration": 2.4 },
+    { "template": "end-card", "text": "Made with motion3d", "subtitle": "Local rendering", "start": 6.6, "duration": 3.4, "fadeIn": 0.5, "fadeOut": 0.4 }
+  ],
+  "voiceover": [
+    { "at": 0.5, "file": "./narration/demo-tone.wav", "engine": "file" }
+  ]
+}

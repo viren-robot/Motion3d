@@ -1,0 +1,20 @@
+{
+  "name": "motion3d",
+  "version": "0.1.0",
+  "description": "Deterministic Three.js scene renderer: scenes, timeline, titles, voiceover, H.264 MP4 via ffmpeg.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "motion3d": "bin/motion3d.js" },
+  "main": "lib/index.js",
+  "exports": { ".": "./lib/index.js" },
+  "files": ["bin", "src", "lib", "examples", "README.md", "PRIVACY.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/",
+    "demo": "node bin/motion3d.js render examples/demo/spec.json out/demo.mp4"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0",
+    "three": "^0.170.0"
+  }
+}
